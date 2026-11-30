@@ -141,6 +141,10 @@
         Do pawns that go to the Gathering get returned to the sites that they
         came from?
       a: Nope!
+    - q: (NF) Do these exchanges count as Negotiations?
+      a: >-
+        Yes! These are Negotations and "When Negotiating" powers can also apply
+        during the Gathering.
   card: The Gathering
 - faq:
     - q: Can I swap this with a locked card?
