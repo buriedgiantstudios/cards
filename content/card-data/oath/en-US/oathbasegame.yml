@@ -46,7 +46,9 @@
     - Order
     - Battle Plan
 - id: OATH-006
-  text: You can muster on cards that have `symbol:favor` or `symbol:secret` on them.
+  text: >-
+    You can muster on cards that already have `symbol:favor` or `symbol:secret`
+    on them.
   image: Pressgangs
   name: Pressgangs
   tags:
@@ -214,8 +216,9 @@
     - Battle Plan
 - id: OATH-023
   text: >-
-    **Action**: Each player burns all their `symbol:secret` except their last.
-    _(The only `symbol:secret` you keep is the one here.)_
+    **Action**: Each player burns all `symbol:secret` from their board and
+    cards except their last `symbol:secret`. 
+    _(Keep only your `symbol:secret` here.)_
   image: Ancient Binding
   name: Ancient Binding
   tags:
@@ -243,7 +246,7 @@
     - Nomad
     - Battle Plan
 - id: OATH-026
-  text: '**Action**: Gain `symbol:favor`.'
+  text: '**Action**: Gain `symbol:secret`.'
   image: Elders
   name: Elders
   tags:
@@ -458,7 +461,7 @@
     - New Foundations
     - Hearth
 - id: OATH-048
-  text: +2 `symbol:diceb`
+  text: + `symbol:diceb`
   image: Extra Provisions
   name: Extra Provisions
   tags:
@@ -1324,7 +1327,7 @@
     - Search
 - id: OATH-135
   text: >-
-    **Action**: Move `symbol:favor` `symbol:favor` from the favor bank from the
+    **Action**: Move `symbol:favor` `symbol:favor` from the favor bank with the
     most `symbol:favor` to that with the least `symbol:favor`. You decide ties.
   image: Levelers
   name: Levelers
@@ -1942,7 +1945,7 @@
     - Beast
 - id: OATH-195
   text: >-
-    ± `symbol:diceb` per `symbol:suit-beast` at any sites if this site is
+    + `symbol:diceb` per `symbol:suit-beast` at any sites if this site is
     targeted.
   image: Walled Garden
   name: Walled Garden
