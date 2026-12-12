@@ -1781,7 +1781,7 @@
     - Travel
 - id: OATH-179
   text: >-
-    **When Played**, discard all `symbol:suit-nomad` and `symbol:suit-beast`
+    **When Played**, discard all `symbol:suit-nomad` and other `symbol:suit-beast`
     cards at sites in your region.
   image: Threatening Roar
   name: Threatening Roar
