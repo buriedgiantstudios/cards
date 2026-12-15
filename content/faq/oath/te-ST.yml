@@ -2,4 +2,5 @@
     - q: >-
         This text is garblish and only available in a locale you shouldn't be able to see.
       a: Yes. Yes it is.
-  card: Wrestlers
+  cards:
+    - Wrestlers
