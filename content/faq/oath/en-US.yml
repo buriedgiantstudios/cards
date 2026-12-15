@@ -1336,3 +1336,8 @@
       a: You can use Town Meeting to take from any combination of favor banks.
   cards:
     - Town Meeting
+- faq:
+    - q: Can I use this if I don't have enough warbands to replace all the bandits?
+      a: No, you need to replace them in full.
+  cards:
+    - Bandit Prince
