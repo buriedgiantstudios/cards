@@ -760,6 +760,9 @@
         Which cards count for the most common suit, and which get discarded
         exactly?
       a: Count and discard cards at all sites. Do not count or discard advisers.
+    - q: >-
+        If the discard is prevented, such as with $link:Wild Pastures (NF)$, does this reduce favor burn?
+      a: Yes, burn one less favor per discard prevented.
   cards:
     - Riots
 - faq:
@@ -1082,6 +1085,9 @@
         If I discard a card that has favor on it, does the favor return to its
         bank in time to take using this power?
       a: Yes!
+    - q: >-
+        If the discard is prevented, such as with $link:Wild Pastures (NF)$, do I still get favor?
+      a: Nope.
   cards:
     - Taming Charm
 - faq:
