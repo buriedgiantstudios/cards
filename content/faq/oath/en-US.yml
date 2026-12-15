@@ -80,7 +80,7 @@
         No. Second Wind says ‘after’, meaning you will resolve all your other
         battle plans first, including Martial Culture.
   cards:
-    - Martial Culture
+    - Martial Culture, Martial Culture (NF)
 - faq:
     - q: Does the killed warband remove a second attack die?
       a: >-
@@ -256,6 +256,15 @@
   cards:
     - Bracken
 - faq:
+    - q: >-
+        Does this include cards discarded from the $link:Banner of the People's Favor - Mob (NF)$ 
+        or cards like $link:Dazzle$?
+      a: >-
+        It includes any cards discarded during the Search action, so it includes
+        the People's Favor, but not cards like $link:Dazzle$.
+  cards:
+    - Bracken (NF)
+- faq:
     - q: 'If I’m the Chancellor, can Citizens campaign?'
       a: Yes! They are only Allies during an ongoing defensive campaign.
   cards:
@@ -280,7 +289,28 @@
         rule it?
       a: 'No, unless they would rule it by having the $link:Bandit Crown$.'
   cards:
+    - Deed Writer, Deed Writer (NF)
+- faq:
+    - q: Exactly how many warbands does the new rules have to place?
+      a: >-
+        Any number they want, but not zero unless they have the $link:Bandit
+        Crown$.
+    - q: >-
+        Can a site be exchanged if the person receiving it has no warbands to
+        rule it?
+      a: 'No, unless they would rule it by having the $link:Bandit Crown$.'
+  cards:
     - Deed Writer
+- faq:
+    - q: Exactly how many warbands does the new rules have to place?
+      a: >-
+        Any number they want except zero.
+    - q: >-
+        Can a site be exchanged if the person receiving it has no warbands to
+        rule it?
+      a: 'No.'
+  cards:
+    - Deed Writer (NF)
 - faq:
     - q: Can the bandits use this?
       a: >-
@@ -559,6 +589,11 @@
   cards:
     - Gossip
 - faq:
+    - q: 'Does this ever trigger during setup or the Chronicle?'
+      a: 'Nope!'
+  cards:
+    - Gossip (NF)
+- faq:
     - q: >-
         Does taking burned favor include if someone recovers a relic from a site
         with a favor burn cost? What if I’m the one recovering it?
@@ -755,14 +790,8 @@
         Nope. They burn all of their secrets except one, whether face up or
         down.
   cards:
-    - Book Burning
+    - Book Burning, Book Burning (NF)
 - faq:
-    - q: 'How does this interact with $link:Pied Piper$?'
-      a: >-
-        You can always play Pied Piper after Family Wagon. If you play Family
-        Wagon after Pied Piper, you can only keep one non-Nomad adviser, so you
-        could keep Pied Piper or one other non-Nomad card. (This ruling has
-        changed.)
     - q: >-
         What happens if I play this into my advisers and already have three
         Nomad advisers?
@@ -770,9 +799,25 @@
         Nothing, this is okay. You check whether to discard based on the new
         adviser limit prompted by the card you are playing. In this case, Family
         Wagon will increase your adviser limit and allow you to play without
-        discarding. (This ruling has changed.)
+        discarding.
+  cards:
+    - Family Wagon, Family Wagon (NF)
+- faq:
+    - q: 'How does this interact with $link:Pied Piper$?'
+      a: >-
+        You can always play Pied Piper after Family Wagon. If you play Family
+        Wagon after Pied Piper, you can only keep one non-Nomad adviser, so you
+        could keep Pied Piper or one other non-Nomad card. (This ruling has
+        changed.)
   cards:
     - Family Wagon
+- faq:
+    - q: 'How does this interact with $link:Pied Piper$?'
+      a: >-
+        You can always play Pied Piper after Family Wagon and vice versa, because
+        Pied Piper ignores the adviser limit.
+  cards:
+    - Family Wagon (NF)
 - faq:
     - q: What if I don’t have any warbands?
       a: Not a problem. You only kill one if you have any on your board.
@@ -787,6 +832,9 @@
         If I am attacking a player who has Imperial Allies, do I have to give a
         favor to each of them?
       a: Nope. Give the favor to the player that you are attacking.
+  cards:
+    - Sticky Fire
+- faq:
     - q: >-
         If my enemy uses a card like $link:Traveling Doctor$ to ignore this, do
         I still give the favor?
@@ -794,7 +842,7 @@
         Yes. More accurately, the card should say ‘If you choose to’ rather than
         ‘If you do.’
   cards:
-    - Sticky Fire
+    - Sticky Fire, Sticky Fire (NF)
 - faq:
     - q: 'How does this interact with $link:Hospital$?'
       a: >-
@@ -812,7 +860,7 @@
         They remain the same color while on the Cage. If they are returned, they
         must return to that Exile and become purple.
   cards:
-    - Obsidian Cage
+    - Obsidian Cage, Obsidian Cage (NF)
 - faq:
     - q: 'How does this interact with $link:Hospital$?'
       a: >-
@@ -823,7 +871,7 @@
         Citizen, what color of warbands do I gain?
       a: You still gain purple warbands.
   cards:
-    - Cursed Cauldron
+    - Cursed Cauldron, Cursed Cauldron (NF)
 - faq:
     - q: When exactly do I place the warbands saved from being killed?
       a: >-
@@ -863,6 +911,15 @@
     - q: Where does the card go after I reveal it?
       a: Just put it back on the discard pile facedown.
     - q: >-
+        What happens if the only site with a matching suit is the site where my
+        pawn is?
+      a: >-
+        You can travel to any other site, since when you Travel you move to a
+        different site.
+  cards:
+    - Brass Horse, Brass Horse (NF)
+- faq:
+    - q: >-
         If I use this to travel from the $link:Shrouded Wood$, but an enemy
         rules it, what happens?
       a: >-
@@ -876,6 +933,14 @@
         different site.
   cards:
     - Brass Horse
+- faq:
+    - q: >-
+        What happens if the only site with a matching suit is the site where my
+        pawn is?
+      a: >-
+        You stay where you are.
+  cards:
+    - Brass Horse (NF)
 - faq:
     - q: >-
         If I’m in $link:The Hidden Place$, can I force them to flip over a
@@ -895,6 +960,14 @@
       a: Face up.
   cards:
     - Whistle
+- faq:
+    - q: >-
+        If they’re in another region and the $link:Narrow Pass (NF)$ is in my region,
+        will Whistle work?
+      a: >-
+        Yes.
+  cards:
+    - Whistle (NF)
 - faq:
     - q: What cases does this cover?
       a: >-
@@ -933,6 +1006,19 @@
         rule sites that have purple warbands on them.
   cards:
     - Vow of Union
+- faq:
+    - q: >-
+        Can I use this to remove the last warband of mine off a
+        site?
+      a: >-
+        No, this follows the normal rules for the minor action that lets you move warbands on and off sites.
+    - q: >-
+        If I am an Imperial campaigning against another Imperial, can I move
+        warbands between Imperial sites and my board?
+      a: >-
+        Yes.
+  cards:
+    - Vow of Union (NF)
 - faq:
     - q: "How does this work if I have $link:Witch's Bargain$?"
       a: >-
@@ -1001,7 +1087,7 @@
         more cards. If you use this power, you must reveal every card you draw
         and the card you keep.'
   cards:
-    - Truthful Harp
+    - Truthful Harp, Truthful Harp (NF)
 - faq:
     - q: 'If I have the $link:Truthful Harp$, what do I have to reveal?'
       a: >-
@@ -1194,7 +1280,7 @@
     - q: Can I bury Visions? What does that do to the Visions Drawn track?
       a: 'Yes you can, and it does not do anything to the Visions Drawn track.'
   cards:
-    - Cracked Horn
+    - Cracked Horn, Cracked Horn (NF)
 - faq:
     - q: Does this work if I play a card facedown in my advisers?
       a: >-

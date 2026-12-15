@@ -1987,7 +1987,7 @@
     - Base Game
     - New Foundations
     - Beast
-- id: OATH-E01-OG
+- id: OATH-199-OG
   text: >-
     Each site ruled by Sprawling Rampart's ruler adds one more `symbol:diceb`
     when targeted.
@@ -1998,7 +1998,7 @@
     - Edifice
     - Order
     - Campaign
-- id: OATH-E02-OG
+- id: OATH-200-OG
   text: '-2 `symbol:dicer` if this site is targeted.'
   image: Bandit Rampart
   name: Bandit Rampart
@@ -2007,7 +2007,7 @@
     - Edifice
     - Order
     - Battle Plan
-- id: OATH-E03-OG
+- id: OATH-201-OG
   text: Players **cannot** target the People's Favor
   image: Hall of Debate
   name: Hall of Debate
@@ -2017,7 +2017,7 @@
     - Edifice
     - Hearth
     - Campaign
-- id: OATH-E04-OG
+- id: OATH-202-OG
   text: Recovering the People's Favor always flips it to the Mob side.
   image: Hall of Mockery
   name: Hall of Mockery
@@ -2027,7 +2027,7 @@
     - Edifice
     - Hearth
     - Recover
-- id: OATH-E05-OG
+- id: OATH-203-OG
   text: In the Chronicle, do not discard sites with any `symbol:suit-beast` cards.
   image: Forest Temple
   name: Forest Temple
@@ -2035,7 +2035,7 @@
     - Base Game
     - Edifice
     - Beast
-- id: OATH-E06-OG
+- id: OATH-204-OG
   text: >-
     Enemies of Ruined Temple's ruler **cannot** play `symbol:suit-beast` cards
     faceup.
@@ -2047,7 +2047,7 @@
     - Edifice
     - Beast
     - Search
-- id: OATH-E07-OG
+- id: OATH-205-OG
   text: >-
     **Action**: Negotiate a binding exchange of `symbol:favor`, `symbol:secret`,
     and advisers with any player.
@@ -2058,7 +2058,7 @@
     - Base Game Only
     - Edifice
     - Discord
-- id: OATH-E08-OG
+- id: OATH-206-OG
   text: >-
     Whenever the `symbol:dicep` is rolled to end the game, Squalid District's
     ruler may increase or decrease this roll by one. Citizens **cannot** use
@@ -2070,7 +2070,7 @@
     - Base Game Only
     - Edifice
     - Discord
-- id: OATH-E09-OG
+- id: OATH-207-OG
   text: >-
     You may swap any number of denizens you draw with random cards from the
     Dispossessed.
@@ -2082,7 +2082,7 @@
     - Edifice
     - Arcane
     - Search
-- id: OATH-E10-OG
+- id: OATH-208-OG
   text: >-
     **Action**: Swap up to five denizens from the top of your region's discard
     pile _(skipping Visions)_ with random cards from the Dispossessed.
@@ -2093,7 +2093,7 @@
     - Base Game Only
     - Edifice
     - Arcane
-- id: OATH-E11-OG
+- id: OATH-209-OG
   text: '**Action**: Draw a relic. Take it or put it on the bottom of the relic deck.'
   image: Ancient Forge
   name: Ancient Forge
@@ -2101,7 +2101,7 @@
     - Base Game
     - Edifice
     - Nomad
-- id: OATH-E12-OG
+- id: OATH-210-OG
   text: '**Action**: Flip this card over.'
   image: Broken Forge
   name: Broken Forge
