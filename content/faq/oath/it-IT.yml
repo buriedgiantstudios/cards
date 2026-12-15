@@ -7,11 +7,13 @@
         Se ho un Alleato Imperiale, posso sacrificare una milizia dalla sua
         plancia?
       a: 'Si, se sta aggiungendo milizie dalla sua plancia al tuo esercito.'
-  card: Wrestlers
+  cards:
+    - Wrestlers
 - faq:
     - q: Se è rimasto un solo favore nella riserva posso prenderlo comunque?
       a: Si!
-  card: Battle Honors
+  cards:
+    - Battle Honors
 - faq:
     - q: >-
         Posso utilizzare il Favore del Popolo due volte se uso questa carta per
@@ -21,35 +23,41 @@
         Posso giocare una carta a faccia in giù se gioco l'altra in un
         territorio?
       a: Si!
-  card: Land Warden
+  cards:
+    - Land Warden
 - faq:
     - q: Si inizia dal giocatore di turno o dal Cancelliere?
       a: Si inizia dal Cancelliere e si prosegue in senso orario.
-  card: Revelation
+  cards:
+    - Revelation
 - faq:
     - q: >-
         Posso dare un'occhiata a tutta la pila degli scarti o posso guardare
         solo la prima carta?
       a: L'intera pila!
-  card: Scryer
+  cards:
+    - Scryer
 - faq:
     - q: >-
         Se trovo la Congiura, posso giocarla a faccia in giù fra i miei
         consiglieri?
       a: Si!
-  card: Inquisitor
+  cards:
+    - Inquisitor
 - faq:
     - q: 'Se divento un Cittadino, ho comunque accesso a questa Visione?'
       a: >-
         Si! La Milizia rimane. Però non sei in grado di vincere con quella
         Visione finché non torni a essere un Esule.
-  card: False Prophet
+  cards:
+    - False Prophet
 - faq:
     - q: >-
         Se gioco questa carta in un territorio, ottengo come al solito anche il
         favore per averla giocata in un territorio?
       a: Si!
-  card: Salad Days
+  cards:
+    - Salad Days
 - faq:
     - q: Posso giocarla nella Città Sommersa?
       a: Si!
@@ -61,7 +69,8 @@
         più lì, Città Sommersa non ha più nessuna capienza.
     - q: Posso giocare questa carta in un territorio a faccia in giù?
       a: No!
-  card: Salt the Earth
+  cards:
+    - Salt the Earth
 - faq:
     - q: >-
         Posso usare questa carta in combinazione con Nuova Energia per svolgere
@@ -69,7 +78,8 @@
       a: >-
         No. Nuova Energia dice espressamente DOPO, quindi devi prima risolvere
         tutti gli altri piani di battaglia, compreso Cultura Marziale
-  card: Martial Culture
+  cards:
+    - Martial Culture
 - faq:
     - q: La milizia eliminata rimuove anche un secondo dado attacco?
       a: >-
@@ -77,7 +87,8 @@
         esattamente una milizia e un dado attacco.
     - q: 'La milizia eliminata, conta ai fini del potere di Calderone Maledetto?'
       a: Si!
-  card: Bear Traps
+  cards:
+    - Bear Traps
 - faq:
     - q: >-
         La Scorta che ottengo, si combina con i poteri che mi consentono di non
@@ -85,7 +96,8 @@
       a: >-
         Si!In questo caso finiresti per ottenere una Scorta durante una Campagna
         invece di consumarle.
-  card: Scouts
+  cards:
+    - Scouts
 - faq:
     - q: Questo potere si combina con quello di Funghi?
       a: >-
@@ -95,13 +107,15 @@
         Se pesco dalla pila degli scarti di un'altra regione, dove devo
         scartare?
       a: Scarta nel mazzo della regione in cui si trova la tua pedina.
-  card: Errand Boy
+  cards:
+    - Errand Boy
 - faq:
     - q: >-
         Posso essere obbligato a viaggiare in questo territorio perdendo di
         conseguenza le milizie?
       a: Certo.
-  card: Boiling Lake
+  cards:
+    - Boiling Lake
 - faq:
     - q: >-
         Il potere si attiva anche se dichiaro come bersaglio una pedina
@@ -110,7 +124,8 @@
         No, devi dichiarare come bersaglio il territorio stesso. Ovviamente, se
         dichiari come bersaglio un territorio e altre cose (pedina, vessilli,
         reliquie ecc.), il potere ha comunque effetto.
-  card: Disgraced Captain
+  cards:
+    - Disgraced Captain
 - faq:
     - q: >-
         Se sono un Cittadino, posso usare questa carta per svolgere l'azione
@@ -124,13 +139,15 @@
       a: >-
         Si. Non vengono aggiunte all'esercito del difensore e tu non sei
         obbligato a dichiarare come bersaglio quel territorio.
-  card: Captains
+  cards:
+    - Captains
 - faq:
     - q: >-
         Se sono un Cittadino, devo ottenere il permesso del Cancelliere per
         spostare le milizie (Legge: 6.5)?
       a: "No, quesa carta è un'eccezione a quella regola!"
-  card: Warning Signals
+  cards:
+    - Warning Signals
 - faq:
     - q: Quanti scambi consente questa carta?
       a: Tanti quanti vogliono i giocatori.
@@ -142,11 +159,13 @@
         Le Pedine che partecipano all'Adunanza, ritornano al territorio da cui
         provengono una volta terminati gli scambi?
       a: No!
-  card: The Gathering
+  cards:
+    - The Gathering
 - faq:
     - q: Posso invertire Mandria con una carta bloccata?
       a: 'No. Una carta bloccata non può essere scartata, spostata o invertita.'
-  card: Great Herd
+  cards:
+    - Great Herd
 - faq:
     - q: >-
         Questa carta ha effetto anche sui piani di battaglia dei giocatori che
@@ -154,23 +173,27 @@
       a: >-
         No. Per PER TUO NEMICO si intende coloro che sono coinvolti nella
         campagna.
-  card: Insect Swarm
+  cards:
+    - Insect Swarm
 - faq:
     - q: >-
         Se sono un Cittadino e il Cancelliere possiede il Segreto più Oscuro,
         attivo anche io questo potere?
       a: 'Si! (Legge: 5.5.3).'
-  card: Fire Talkers
+  cards:
+    - Fire Talkers
 - faq:
     - q: Perché dovrei eliminare una delle mie milizie?
       a: Per aggiornare più Scorte durante la tua Fase Riposo.
-  card: Wolves
+  cards:
+    - Wolves
 - faq:
     - q: >-
         Ogni Cittadino deve posizionare i favori considerando tutte le carte
         presenti nei territori Imperiali?
       a: Si. Sia i Cittadini che il Cancelliere controllano quei territori.
-  card: Dissent
+  cards:
+    - Dissent
 - faq:
     - q: >-
         Se la riserva del difensore ha meno di 4 dadi nel momento in cui attivo
@@ -182,11 +205,13 @@
         potere.
     - q: Ignoro i teschi anche se non ottengo i dadi aggiuntivi?
       a: Si!
-  card: Rangers
+  cards:
+    - Rangers
 - faq:
     - q: 'Combinata con Funghi, Presagio mi consente di pescare due carte?'
       a: Si. Suppongo che tu sappia dove trovare la roba di qualità.
-  card: Augury
+  cards:
+    - Augury
 - faq:
     - q: >-
         In quale caso posso attivare il potere di questa carta quando sto
@@ -196,23 +221,27 @@
         Devo comunque pagare per la carta Pedaggio se sto attivando questo
         potere?
       a: Si. Anche se devo ammettere che è poco tematico.
-  card: Portal
+  cards:
+    - Portal
 - faq:
     - q: ' Posso eliminare una milizia in un territorio e una in un altro? Oppure eliminarne una in un territorio e una dalla plancia?'
       a: ' Si, puoi scegliere la combinazione che preferisci.'
-  card: Terror Spells
+  cards:
+    - Terror Spells
 - faq:
     - q: >-
         Come si combina questa carta con l'effetto di Incauto del Reliquiario
         Imperiale?
       a: Non ottieni comunque il favore dall'effetto di Incauto.
-  card: Vow of Poverty
+  cards:
+    - Vow of Poverty
 - faq:
     - q: Cosa si intende per ALTRI SIMBOLI?
       a: >-
         Tutti i simboli che non siano Arcano, che è il simbolo di Clan di
         Guerrieri.
-  card: Kindred Warriors
+  cards:
+    - Kindred Warriors
 - faq:
     - q: >-
         Comprende anche le carte scartate per effetto del Favore del Popolo o di
@@ -220,11 +249,13 @@
       a: >-
         Comprende tutte le carte scartate durante l'azione Ricerca, include,
         quindi, il Favore del Popolo, ma non carte come Bagliore.
-  card: Bracken
+  cards:
+    - Bracken
 - faq:
     - q: "Se sono il Cancelliere, i Cittadini possono svolgere l'azione Campagna?"
       a: Si! Sono Alleati come difensori solo durante una campagna in corso.
-  card: Vow of Peace
+  cards:
+    - Vow of Peace
 - faq:
     - q: >-
         Aspetta un attimo, posso concludere un accordo con un Esule se sono un
@@ -252,22 +283,26 @@
       a: >-
         No, a meno che non possa controllarlo perché possiede la Corona del
         Bandito.
-  card: Deed Writer
+  cards:
+    - Deed Writer
 - faq:
     - q: I banditi possono utilizzare questa carta?
       a: >-
         Se devono scartare una o più carte Nomade, scartano la prima carta
         Bestia che controllano, partendo dal primo spazio più in alto del Fulcro
         fino ad arrivare a quello più in basso delle Terre Selvagge.
-  card: Wild Mounts
+  cards:
+    - Wild Mounts
 - faq:
     - q: Il risultato totale include i teschi che ho tirato?
       a: Si!
-  card: Lancers
+  cards:
+    - Lancers
 - faq:
     - q: Devo scartare la carta se scelgo +/-1 dadi attacco?
       a: 'No, solo se scegli +/-3.'
-  card: Mountain Giant
+  cards:
+    - Mountain Giant
 - faq:
     - q: Questo potere sposta l'indicatore sul tracciato delle Visioni Pescate?
       a: Si.
@@ -286,7 +321,8 @@
         No e questo mi rattrista molto, ma il testo sulla carta è proprio come
         quello dell'azione secondaria per giocare a faccia in su un consigliere
         a faccia in giù, quindi è così che deve andare.
-  card: Oracle
+  cards:
+    - Oracle
 - faq:
     - q: >-
         Se sono un Cittadino e il Cancelliere viene attaccato, il potere di
@@ -296,7 +332,8 @@
         Se sono un Esule, posso attivare il potere di questa carta per aiutare
         altri Esuli che sono stati attaccati?
       a: No!
-  card: Gleaming Armor
+  cards:
+    - Gleaming Armor
 - faq:
     - q: >-
         Anche il segreto aggiuntivo della carta Armatura Lucente è considerato
@@ -314,7 +351,8 @@
         L'effetto di questo potere impedisce anche l'azione reclutamento dalla
         carta Rito di Iniziazione?
       a: No! Reclutamento non è un potere.
-  card: Spell Breaker
+  cards:
+    - Spell Breaker
 - faq:
     - q: In quale preciso momento ottengo il favore?
       a: >-
@@ -322,28 +360,33 @@
         5.1.4). Ad esempio, il giocatore ottiene prima i favori per aver giocato
         in un territorio, ma risolve i poteri Appena Giocata (Legge: 7.3.3) dopo
         Sellaio.
-  card: Saddle Makers
+  cards:
+    - Saddle Makers
 - faq:
     - q: Grande Crociata è compresa nel numero di carte Nomade che controllo?
       a: Si.
-  card: Great Crusade
+  cards:
+    - Great Crusade
 - faq:
     - q: Cosa comporta per le reliquie essere bloccate?
       a: >-
         Non è possibile interagirci e non possono essere recuperate o scartate.
         Sono bloccate nel territorio, eccetto per il controllore di Antico
         Lignaggio.
-  card: Ancient Bloodline
+  cards:
+    - Ancient Bloodline
 - faq:
     - q: >-
         Se sono un Cittadino devo chiedere il permesso al Cancelliere (Legge:
         6.5)?
       a: No. È un modo per eludere la regola.
-  card: Messenger
+  cards:
+    - Messenger
 - faq:
     - q: Vengono bruciati anche i segreti posizionati sul Segreto più Oscuro?
       a: No.
-  card: Ancient Binding
+  cards:
+    - Ancient Binding
 - faq:
     - q: >-
         Il potere di questa carta dimezza i dadi attacco prima o dopo aver usato
@@ -352,7 +395,8 @@
         Modifica il numero di dadi che l'attaccante tira, quindi dimezza il
         numero finale di dadi dopo che è già stato modificato dai piani di
         battaglia.
-  card: Mounted Patrol
+  cards:
+    - Mounted Patrol
 - faq:
     - q: >-
         Il segreto che pago per attivare il potere della carta si sposta insieme
@@ -369,13 +413,15 @@
         No. Solo Pifferaio Magico ignora il limite di consiglieri, quindi non ti
         costringe a scartare una carta quando lo giochi, ma conta comunque nel
         numero totale di consiglieri.
-  card: Pied Piper
+  cards:
+    - Pied Piper
 - faq:
     - q: >-
         Il potere di questa carta si combina con poteri come quelli della carta
         Presagio o il modificatore di Avaro sul Reliquiario Imperiale?
       a: Si!
-  card: Mushrooms
+  cards:
+    - Mushrooms
 - faq:
     - q: >-
         Vale anche per i dadi aggiunti da altre fonti come i piani di battaglia
@@ -397,7 +443,8 @@
         Se è il Cancelliere a possedere la carta si, perché è sempre un Alleato.
         Se invece è un Cittadino a possederla no, perché i bersagli sono già
         stati dichiarati.
-  card: Giant Python
+  cards:
+    - Giant Python
 - faq:
     - q: >-
         Se sto attaccando l'Impero e utilizzo questa carta, gli Alleati
@@ -405,7 +452,8 @@
       a: >-
         No. In questa situazione considera come DIFENSORE l'intera parte che sta
         difendendo.
-  card: Specialist
+  cards:
+    - Specialist
 - faq:
     - q: >-
         Cosa succede se inverto questa carta con il Pifferaio Magico e l'altro
@@ -413,7 +461,8 @@
       a: >-
         L'altro giocatore deve scartare una carta dai suoi consiglieri, ma non
         può scartare Incantatrice.
-  card: Enchantress
+  cards:
+    - Enchantress
 - faq:
     - q: >-
         Posso prendere l'ultimo segreto di un giocatore? Molte carte non lo
@@ -427,13 +476,15 @@
       a: >-
         Non puoi usarla per dare i tuoi segreti, ma puoi dare favori per
         prendere segreti.
-  card: Witch's Bargain
+  cards:
+    - Witch's Bargain
 - faq:
     - q: Devo modificare il risultato prima o dopo aver tirato il dado?
       a: 'Dopo, anche se dubito che possa mai avere importanza.'
     - q: Cosa succede se tiro un 6 e aumento il tiro?
       a: La partita termina comunque.
-  card: Squalid District
+  cards:
+    - Squalid District
 - faq:
     - q: >-
         Posso applicare i modificatori dell'azione Commercio dei consiglieri
@@ -450,7 +501,8 @@
         Posso attivare questo potere per eludere Voto di Povertà e Voto di
         Fratellanza?
       a: 'Si. Proprio un voto sincero, vero?'
-  card: Master of Disguise
+  cards:
+    - Master of Disguise
 - faq:
     - q: >-
         Posso attaccare un giocatore che non controlla il mio territorio e la
@@ -466,7 +518,8 @@
         Posso attivare questo potere se l'attaccante ha attivato quello di Nuova
         Energia?
       a: 'Si, prima risolvi Attacco Furtivo, poi Nuova Energia.'
-  card: Sneak Attack
+  cards:
+    - Sneak Attack
 - faq:
     - q: >-
         Il potere di questa carta si attiva se gioco a faccia in su un
@@ -476,7 +529,8 @@
         Devo pagare per Lavori Forzati quando gioco una carta a faccia in giù, e
         nuovamente quando la gioco a faccia in su?
       a: Si! La schiavitù non è piacevole.
-  card: Forced Labor
+  cards:
+    - Forced Labor
 - faq:
     - q: >-
         Carte come Tasse Imperiali prendono i favori dalla riserva Nomadi in
@@ -490,13 +544,15 @@
       a: >-
         No. Puoi usare i favori presenti nella riserva Nomadi come se fossero
         sulla tua plancia, ma non sei obbligato a farlo.
-  card: Vow of Kinship
+  cards:
+    - Vow of Kinship
 - faq:
     - q: 'Se possiedo già una Visione a faccia in su, sono obbligato a scartarla?'
       a: No! Semplicemente non puoi giocarne di nuove.
     - q: Posso giocare la Congiura se ho questa carta?
       a: No! La Congiura è una Visione.
-  card: Vow of Obedience
+  cards:
+    - Vow of Obedience
 - faq:
     - q: >-
         Cosa faccio se pesco una sola carta, ma non posso giocarla a faccia in
@@ -512,14 +568,16 @@
         Questa carta influenza il lato sul quale si trovano i consiglieri
         durante la preparazione?
       a: No.
-  card: Gossip
+  cards:
+    - Gossip
 - faq:
     - q: >-
         Se qualcuno recupera una reliquia da un territorio che ha come costo
         bruciare un favore, posso prenderlo io? E nel caso fossi io a
         recuperarla?
       a: 'Si, in entrambi i casi prendi il favore.'
-  card: Vow of Renewal
+  cards:
+    - Vow of Renewal
 - faq:
     - q: 'Esattamente, quando devo pagare il costo per attivare questo potere?'
       a: >-
@@ -548,14 +606,16 @@
       a: >-
         Nel suo complesso. È meno probabile avere successo nel tiro se ci sono
         più reliquie, ma in quel caso le otterresti tutte.
-  card: Relic Thief
+  cards:
+    - Relic Thief
 - faq:
     - q: Come si combina con Bosco Spettrale?
       a: >-
         Devi scegliere se utilizzare Tende all'inizio della tua azione. Se il
         controllore di Bosco Spettrale ti obbliga a viaggiare in un'altra
         regione, il potere di Tende non si attiva.
-  card: Tents
+  cards:
+    - Tents
 - faq:
     - q: >-
         Posso essere obbligato a viaggiare nel territorio in cui si trova
@@ -563,14 +623,16 @@
       a: Solo se scegli di pagare il favore di Pedaggio o se non devi farlo.
     - q: Devo pagare i banditi quando viaggio in un territorio a faccia in giù?
       a: 'No, dato che nessuno controlla i territori a faccia in giù.'
-  card: Toll Roads
+  cards:
+    - Toll Roads
 - faq:
     - q: >-
         Se i banditi controllano Codice d'Onore insieme ad altri piani di
         battaglia che possono utilizzare, quali piani di battaglia devono
         utilizzare quando sono il difensore durante una campagna?
       a: Devono utilizzare Codice d'Onore e basta.
-  card: Code of Honor
+  cards:
+    - Code of Honor
 - faq:
     - q: >-
         Posso attivare il potere di Portantina per posizionare la pedina in un
@@ -590,13 +652,15 @@
         controllare il Bosco Spettrale, viaggia nel tuo stesso territorio. Se un
         terzo giocatore controlla il Bosco Spettrale, spetta a quel giocatore
         decidere dove viaggiate.
-  card: Palanquin
+  cards:
+    - Palanquin
 - faq:
     - q: >-
         Posso dichiarare come bersaglio una reliquia che si trova in un
         territorio che controllo già?
       a: 'No, devi dichiarare come bersaglio anche il territorio.'
-  card: Relic Hunter
+  cards:
+    - Relic Hunter
 - faq:
     - q: >-
         Cosa succede se il mio nemico possiede più consiglieri dello stesso
@@ -607,7 +671,8 @@
         dei favori.
     - q: Cosa succede se i banditi controllano questa carta e sono vittoriosi?
       a: Bruciate i favori ottenuti.
-  card: Military Parade
+  cards:
+    - Military Parade
 - faq:
     - q: >-
         Questa carta mi permette anche di ignorare i poteri di carte (come
@@ -623,14 +688,16 @@
         Bestia, non devi consumare Scorte. Se hai meno di 2 Scorte, il nemico
         può impedire la tua azione Viaggio, o permetterti di viaggiare in un
         territorio con una carta Bestia senza consumare Scorte.
-  card: Forest Paths
+  cards:
+    - Forest Paths
 - faq:
     - q: >-
         Posso applicare i modificatori dell'azione Commercio nel territorio dove
         si trova fisicamente la mia pedina, oltre al territorio in cui sto
         commerciando, come se la mia pedina si trovasse lì?
       a: No! Solo nel nuovo territorio.
-  card: Small Friends
+  cards:
+    - Small Friends
 - faq:
     - q: >-
         Posso considerare gli altri simboli anche al di fuori dell'azione
@@ -638,7 +705,8 @@
       a: >-
         No! È un modificatore relativo solo all'azione Commercio. Questa carta è
         un pochino più bizzarra delle altre.
-  card: Acting Troupe
+  cards:
+    - Acting Troupe
 - faq:
     - q: >-
         Per quanto riguarda la tessera obiettivo Custode della Difesa: ottengo
@@ -647,7 +715,8 @@
       a: >-
         No. Devi contare il numero di reliquie dopo aver completato questa
         azione.
-  card: Fae Merchant
+  cards:
+    - Fae Merchant
 - faq:
     - q: >-
         Se non ci sono milizie nel territorio verso cui sto viaggiando, devo
@@ -661,7 +730,8 @@
         Se viaggio verso un territorio in cui è presente solo una delle mie
         milizie, devo eliminarla? Dimmi di no!
       a: Mi dispiace ma devi eliminarla!
-  card: Tyrant
+  cards:
+    - Tyrant
 - faq:
     - q: >-
         La restrizione A MENO CHE IL TUO NEMICO NON ABBIA IL FAVORE DEL POPOLO
@@ -669,11 +739,13 @@
       a: >-
         Si, tutto il potere non si attiva se il tuo nemico possiede il Favore
         del Popolo.
-  card: The Great Levy
+  cards:
+    - The Great Levy
 - faq:
     - q: Posso prendere il favore aggiuntivo da una diversa riserva condivisa?
       a: 'No, come al solito deve provenire dalla stessa riserva condivisa.'
-  card: Secret Signal
+  cards:
+    - Secret Signal
 - faq:
     - q: Cosa si intende per ALTRE CARTE?
       a: >-
@@ -685,7 +757,8 @@
       a: >-
         Conta e scarta tutte le carte presenti su ogni territorio. Non contare o
         scartare i Consiglieri.
-  card: Riots
+  cards:
+    - Riots
 - faq:
     - q: >-
         Se sto attaccando un giocatore che ha degli Alleati Imperiali, devo dare
@@ -699,11 +772,13 @@
         Posso utilizzare questa carta quando attacco la sua pedina e i favori,
         bruciando così i favori che dovrei dare a quel giocatore?
       a: Si. Sei una persona orribile e lo adoro.
-  card: Peace Envoy
+  cards:
+    - Peace Envoy
 - faq:
     - q: Il potere include anche la Congiura?
       a: Certo!
-  card: Book Binders
+  cards:
+    - Book Binders
 - faq:
     - q: >-
         Se sulla plancia del mio nemico ci sono segreti a faccia in giù, deve
@@ -711,7 +786,8 @@
       a: >-
         No. Li brucia tutti eccetto uno, non importa se sono a faccia in su o a
         faccia in giù.
-  card: Book Burning
+  cards:
+    - Book Burning
 - faq:
     - q: Come si combina con Pifferaio Magico?
       a: >-
@@ -726,7 +802,8 @@
         Sfortunatamente, prima devi scartare uno dei consiglieri Nomade, perché
         il potere di Carro di Famiglia si attiva dopo aver controllato il tuo
         limite di consiglieri.
-  card: Family Wagon
+  cards:
+    - Family Wagon
 - faq:
     - q: Cosa succede se non possiedo nessuna Milizia?
       a: Nessun problema. La elimini solo se ne hai almeno una sulla tua plancia.
@@ -734,13 +811,15 @@
         Posso essere obbligato a viaggiare da un territorio su cui ha effetto
         questa carta, perdendo di conseguenza una milizia?
       a: Si!
-  card: Grasping Vines
+  cards:
+    - Grasping Vines
 - faq:
     - q: >-
         Se sto attaccando un giocatore che ha Alleati Imperiali, devo dare un
         favore a ognuno di loro?
       a: No. Dai il favore solo al giocatore che stai attaccando.
-  card: Sticky Fire
+  cards:
+    - Sticky Fire
 - faq:
     - q: Come si combina questa carta con Ospedale?
       a: >-
@@ -761,7 +840,8 @@
         Mentre sono su Gabbia di Ossidiana, rimangono dello stesso colore. Se
         devono essere spostate ritornano a quell'Esule e diventano milizie
         viola.
-  card: Obsidian Cage
+  cards:
+    - Obsidian Cage
 - faq:
     - q: Come si combina questa carta con Ospedale?
       a: >-
@@ -771,7 +851,8 @@
         Se sono un Cittadino e svolgo l'azione Campagna contro il Cancelliere o
         un altro Cittadino, di quale colore saranno le milizie che ottengo?
       a: Ottieni comunque milizie viola.
-  card: Cursed Cauldron
+  cards:
+    - Cursed Cauldron
 - faq:
     - q: >-
         Posso attivare il potere di questa carta anche se il Segreto più Oscuro
@@ -780,7 +861,8 @@
         Si, e quando un giocatore lo recupera, i segreti in eccesso vanno
         rimessi nella riserva condivisa (che è considerata il precedente
         possessore).
-  card: Storyteller
+  cards:
+    - Storyteller
 - faq:
     - q: >-
         Posso attivare il potere di questa carta per posizionare un segreto sul
@@ -788,7 +870,8 @@
       a: >-
         Si, e tutti i segreti in eccesso vanno rimessi nella riserva condivisa
         quando un giocatore lo recupera.
-  card: Forgotten Vault
+  cards:
+    - Forgotten Vault
 - faq:
     - q: >-
         Se i banditi controllano questa carta, è possibile recuperare il Segreto
@@ -796,7 +879,8 @@
       a: >-
         No, come specificato nel glossario, i banditi considerano tutti gli
         altri giocatori come nemici.
-  card: Tome Guardians
+  cards:
+    - Tome Guardians
 - faq:
     - q: >-
         Posso attivare questo potere se la pila degli scarti della mia regione è
@@ -822,7 +906,8 @@
       a: >-
         Puoi viaggiare verso qualsiasi altro territorio, dato che per svolgere
         l'azione Viaggio ti devi spostare da quello in cui ti trovi attualmente.
-  card: Brass Horse
+  cards:
+    - Brass Horse
 - faq:
     - q: >-
         Se mi trovo nelle Rovine Nascoste, posso obbligare l'altro giocatore a
@@ -842,7 +927,8 @@
       a: No. Aspettati che Fischietto ti venga rubata da un momento all'altro!
     - q: L'altro giocatore ottiene il segreto a faccia in su o in giù?
       a: A faccia in su.
-  card: Whistle
+  cards:
+    - Whistle
 - faq:
     - q: Quali casi copre questa carta?
       a: >-
@@ -850,7 +936,8 @@
         posizionarci sopra le milizie. Non puoi spostare milizie dalla tua
         plancia svolgendo un'azione secondaria (Legge: 6.5). Non puoi utilizzare
         Segnali di Fumo per spostare milizie, e così via.
-  card: Ring of Devotion
+  cards:
+    - Ring of Devotion
 - faq:
     - q: >-
         Posso utilizzare questa carta per rimuovere o sacrificare la mia ultima
@@ -888,36 +975,42 @@
         Si. Inoltre quelle stesse milizie non vengono aggiunte a nessun esercito
         difensore. Spero proprio che il Cancelliere sia pronto a cacciarti
         dall'Impero!
-  card: Vow of Union
+  cards:
+    - Vow of Union
 - faq:
     - q: Come funziona Voci di Silenzio se possiedo Patto con la Strega?
       a: >-
         Non puoi utilizzarla per dare i tuoi segreti, ma gli altri giocatori
         possono comunque prenderli. Dare e prendere sono due diverse parole
         chiave, vedi glossario.
-  card: Vow of Silence
+  cards:
+    - Vow of Silence
 - faq:
     - q: Posso utilizzare questa carta insieme al Favore del Popolo?
       a: Certo!
-  card: Crop Rotation
+  cards:
+    - Crop Rotation
 - faq:
     - q: Posso giocare questa carta se ho già due consiglieri bloccati?
       a: >-
         No. Devi essere in grado di soddisfare le condizioni del tuo limite di
         consiglieri e in questi caso non potresti.
-  card: Insomnia
+  cards:
+    - Insomnia
 - faq:
     - q: Posso giocare questa carta se ho già due consiglieri bloccati?
       a: >-
         No. Devi essere in grado di soddisfare le condizioni del tuo limite di
         consiglieri e in questo caso non potresti.
-  card: Silver Tongue
+  cards:
+    - Silver Tongue
 - faq:
     - q: Posso giocare questa carta se ho già due consiglieri bloccati?
       a: >-
         No. Devi essere in grado di soddisfare le condizioni del tuo limite di
         consiglieri e in questo caso non potresti.
-  card: Assassin
+  cards:
+    - Assassin
 - faq:
     - q: Posso essere obbligato a viaggiare in questo territorio?
       a: Solo se decidi di girare un segreto a faccia in giù.
@@ -929,48 +1022,56 @@
         Si! Quindi, se viaggi in questo territorio e poi dichiari come bersaglio
         il territorio e la pedina che si trova qui, devi girare a faccia in giù
         due segreti.
-  card: The Hidden Place
+  cards:
+    - The Hidden Place
 - faq:
     - q: >-
         Posso decidere di non bruciare un segreto e rimettere solo la carta
         nella scatola?
       a: Si! Il testo specifica PUOI….
-  card: Conspiracy
+  cards:
+    - Conspiracy
 - faq:
     - q: >-
         Se scarto una carta con sopra un favore, il favore ritorna alla riserva
         corrispondente in tempo per essere ottenuto attivando questo potere?
       a: Si!
-  card: Taming Charm
+  cards:
+    - Taming Charm
 - faq:
     - q: >-
         Questa carta mi consente di continuare a pescare anche se pesco una
         Visione dal mazzo del mondo?
       a: No. Devi comunque fermarti se ne peschi una.
-  card: Truthful Harp
+  cards:
+    - Truthful Harp
 - faq:
     - q: 'Se possiedo Arpa della Verità, quali carte devo rivelare?'
       a: >-
         Le carte che peschi dal mazzo o dalla pila degli scarti, e la carta che
         decidi di tenere, ma non le carte dagli Emarginati che hai invertito ma
         non hai tenuto.
-  card: Great Spire
+  cards:
+    - Great Spire
 - faq:
     - q: Il Cancelliere può usare questa carta?
       a: >-
         Si! E gli altri giocatori dovrebbero seriamente pensare di portargliela
         via.
-  card: Skeleton Key
+  cards:
+    - Skeleton Key
 - faq:
     - q: >-
         Questa carta ha effetto anche sui territori vuoti, controllati dai
         banditi?
       a: Si!
-  card: Key to the City
+  cards:
+    - Key to the City
 - faq:
     - q: Ottengo una milizia anche se un altro giocatore mi obbliga a viaggiare?
       a: Si!
-  card: Dragonskin Drum
+  cards:
+    - Dragonskin Drum
 - faq:
     - q: >-
         Posso attivare questo potere per ritirare la stessa riserva di dadi più
@@ -988,7 +1089,8 @@
       a: >-
         Si! Malasorte è formulata in modo piuttosto strano, lo puoi fare perché
         non è un piano di battaglia, invece il suo potere è permanente.
-  card: Jinx
+  cards:
+    - Jinx
 - faq:
     - q: >-
         Posso attivare questo potere per eludere il potere del Bosco Spettrale
@@ -996,7 +1098,8 @@
       a: >-
         Sfortunatamente, no. Controlli unicamente le carte presenti nei
         territori, non i territori stessi.
-  card: Grand Mask
+  cards:
+    - Grand Mask
 - faq:
     - q: >-
         Posso usare lo Scettro Imperiale nello stesso turno in cui l'ho ottenuto
@@ -1005,14 +1108,16 @@
         Si! Prendere e Dare sono due precise parole chiave, in questo caso è
         come se il potere di venisse liberamente donato invece di averlo
         conquistato.
-  card: The Grand Scepter
+  cards:
+    - The Grand Scepter
 - faq:
     - q: Come si combina questa carta con Vallata Fertile?
       a: >-
         Se giochi una carta Focolare nella Vallata Fertile, ottieni un segreto
         (per averla giocata in un territorio) e un favore (per averla giocata
         nella Vallata Fertile).
-  card: Book of Records
+  cards:
+    - Book of Records
 - faq:
     - q: >-
         Posso utilizzare Fanatici se dopo aver tirato dei teschi il mio esercito
@@ -1020,7 +1125,8 @@
       a: >-
         No. Devi controllare se il tuo esercito è più piccolo di quello del
         difensore nel momento in cui utilizzi il piano di battaglia.
-  card: Zealots
+  cards:
+    - Zealots
 - faq:
     - q: >-
         Quindi, in parole povere, se possiedo questa carta ottengo una milizia
@@ -1067,7 +1173,8 @@
       a: >-
         Posizioni una milizia su tutti i territori che controlla, anche quelli
         dove non ha milizie.
-  card: Bandit Crown
+  cards:
+    - Bandit Crown
 - faq:
     - q: >-
         Questa carta impedisce che i territori vengano scartati anche se il
@@ -1086,7 +1193,8 @@
       a: >-
         No, Tempio Colossale evita unicamente che un territorio venga scartato,
         non che un edificio cada in rovina per mancanza di controllo.
-  card: Forest Temple
+  cards:
+    - Forest Temple
 - faq:
     - q: >-
         Cosa si intende per PROMESSE DI AZIONI FUTURE? Nella stessa partita? In
@@ -1094,7 +1202,8 @@
       a: >-
         Spetta al vostro gruppo decidere, è uno di quei casi che ricade
         nell'ambito degli Accordi di Gruppo (Guida Rapida: p.31).
-  card: The Tribunal
+  cards:
+    - The Tribunal
 - faq:
     - q: >-
         Posso guardare le prime cinque carte prima di decidere quante
@@ -1103,7 +1212,8 @@
         No. Devi decidere quante ne vuoi invertire senza guardarle. È meglio che
         tu sappia bene cosa c'è nel mazzo se ti vuoi sbarazzare proprio di certe
         carte!
-  card: Fallen Spire
+  cards:
+    - Fallen Spire
 - faq:
     - q: >-
         Se un altro giocatore mi obbliga a viaggiare dal Bosco Spettrale e sono
@@ -1127,23 +1237,27 @@
         Nel livello Facile, viaggia come da regolamento. Nel livello Esperto, la
         tua destinazione viene decisa dal giocatore seguendo le regole descritte
         in Poteri e Permessi del Principe.
-  card: Shrouded Wood
+  cards:
+    - Shrouded Wood
 - faq:
     - q: >-
         Posso rimettere anche le Visioni sul fondo del mazzo del mondo? Che
         effetto avrebbe in quel caso sul tracciato delle Visioni Pescate?
       a: 'Si certo, e non ha nessun effetto sul tracciato delle Visioni Pescate.'
-  card: Cracked Horn
+  cards:
+    - Cracked Horn
 - faq:
     - q: >-
         Quando gioco Festa di Benvenuto, il potere si attiva anche per la carta
         stessa?
       a: No.
-  card: Welcoming Party
+  cards:
+    - Welcoming Party
 - faq:
     - q: Ottengo il favore se inverto la carta nel territorio?
       a: No. INVERTIRE è diverso da GIOCARE.
-  card: Horned Mask
+  cards:
+    - Horned Mask
 - faq:
     - q: >-
         Cosa succede se non ho favori da posizionare sul vessillo durante la
@@ -1157,7 +1271,8 @@
         Succede qualcosa ai segreti posizionati sul Favore del Popolo se do via
         il vessillo?
       a: No!
-  card: Banner of the People's Favor
+  cards:
+    - Banner of the People's Favor
 - faq:
     - q: >-
         Posso semplicemente posizionare un favore e rimettere un favore nella
@@ -1165,7 +1280,8 @@
       a: >-
         Puoi posizionare un favore e rimettere un favore nella riserva,
         mantenendo la stessa quantità.
-  card: Banner of the Mob's Favor
+  cards:
+    - Banner of the Mob's Favor
 - faq:
     - q: >-
         Posso recuperarlo da un altro giocatore che non ha carte nel proprio
@@ -1175,4 +1291,5 @@
         Succede qualcosa ai segreti posizionati sul Segreto più Oscuro se do via
         il vessillo?
       a: No!
-  card: Banner of the Darkest Secret
+  cards:
+    - Banner of the Darkest Secret
