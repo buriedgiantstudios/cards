@@ -657,10 +657,6 @@
   cards:
     - Code of Honor
 - faq:
-    - q: 'Can I use Palanquin to go to a site with $link:Toll Roads$?'
-      a: >-
-        Yes, but the player whose pawn is at your site must choose to give a
-        favor to Toll Roads’ ruler, if they don’t rule it themself.
     - q: 'If we’re both at the $link:Shrouded Wood$, who chooses where we go?'
       a: >-
         You will always go to the site that you choose, as long as the other
@@ -669,6 +665,14 @@
         If they rule the Shrouded Wood, they will travel to the same site as
         you. If a third party rules the Shrouded Wood, the third party will
         choose where the player travels.
+    - q: 'Can the player being forced to travel use Travel modifiers to affect where they can go?'
+      a: >-
+        No. The ability to Travel is checked before the Travel actually begins,
+        so Travel modifiers could not be used, since they are activated at the
+        start of the action.
+    - q: 'Can I use Palanquin to go to a site with $link:Toll Roads$?'
+      a: >-
+        No, for the reason stated in the previous FAQ. (This ruling changed in Dec 2026.)
   cards:
     - Palanquin
 - faq:
