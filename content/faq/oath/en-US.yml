@@ -1022,6 +1022,10 @@
         warbands between Imperial sites and my board?
       a: >-
         Yes.
+    - q: >-
+        Can I both place warbands at sites and take them?
+      a: >-
+        No, you must do one or the other.
   cards:
     - Vow of Union (NF)
 - faq:
