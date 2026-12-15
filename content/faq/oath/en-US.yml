@@ -5,6 +5,8 @@
       a: Yes. They’ve already targeted it.
     - q: 'If I have an Imperial Ally, can I sacrifice a warband from their board?'
       a: 'If their board is adding warbands to your force, yes.'
+    - q: 'In New Foundations, can bandits use this?'
+      a: 'No.'
   cards:
     - Wrestlers
 - faq:
