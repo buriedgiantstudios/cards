@@ -789,6 +789,11 @@
       a: >-
         Nope. They burn all of their secrets except one, whether face up or
         down.
+    - q: >-
+        If another player has secrets on cards, such as if $link:Sneak Attack$
+        is used, are those secrets protected?
+      a: >-
+        Yes, secrets on cards are protected. Book Burning only affects secrets on the board.
   cards:
     - Book Burning, Book Burning (NF)
 - faq:
