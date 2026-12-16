@@ -7,3 +7,6 @@
 - errata:
     - text: This card should say 'if your pawn is **raided** at this site...' to prevent the Chancellor from allowing Citizens at other sites to use it. (NOT IN PRINT)
   card: Towering Rampart
+- errata:
+    - text: This card needs to specify that bandits burn the favor if they use it. (NOT IN PRINT)
+  card: Military Parade

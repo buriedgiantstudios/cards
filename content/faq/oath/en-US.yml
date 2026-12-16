@@ -685,11 +685,6 @@
       a: >-
         Take one favor per adviser of that suit. So if they have two Hearth
         advisers, take two favor from the Hearth bank.
-    - q: What happens if the bandits rule this and are victorious?
-      a: >-
-        Burn the gained favor. I will likely add a clarifying rule to always
-        burn favor going to bandits, since this behavior is baked into cards
-        like $link:Toll Roads$.
   cards:
     - Military Parade
 - faq:
