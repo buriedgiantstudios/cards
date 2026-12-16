@@ -1364,3 +1364,8 @@
       a: No, you need to replace them in full.
   cards:
     - Bandit Prince
+- faq:
+    - q: Does this double only the 3 legacy points from winning, or all legacy points?
+      a: All of them!
+  cards:
+    - Ruined Temple (NF)
