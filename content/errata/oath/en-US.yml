@@ -4,3 +4,6 @@
 - errata:
     - text: This card should state explicitly that it ignores its own locked restriction. (NOT IN PRINT)
   card: Giant's Path
+- errata:
+    - text: This card should say 'if your pawn is **raided** at this site...' to prevent the Chancellor from allowing Citizens at other sites to use it. (NOT IN PRINT)
+  card: Towering Rampart
