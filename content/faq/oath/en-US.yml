@@ -1229,6 +1229,13 @@
   cards:
     - Bandit Crown
 - faq:
+    - q: When using these cards, do the bandits also rule, or do only I rule?
+      a: >-
+        Only you rule for the purpose of using those cards.
+        This means you can get around cards such as $link:Bandit Forest$.
+  cards:
+    - Bandit Crown (NF)
+- faq:
     - q: >-
         Does this protect sites from being discarded even if the winner does not
         rule it?
