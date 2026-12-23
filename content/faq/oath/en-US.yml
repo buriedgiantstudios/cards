@@ -5,6 +5,8 @@
       a: Yes. They’ve already targeted it.
     - q: 'If I have an Imperial Ally, can I sacrifice a warband from their board?'
       a: 'If their board is adding warbands to your force, yes.'
+    - q: 'In New Foundations, can bandits use this?'
+      a: 'No.'
   cards:
     - Wrestlers
 - faq:
@@ -314,9 +316,7 @@
 - faq:
     - q: Can the bandits use this?
       a: >-
-        If they would discard two or more Nomads, they discard the first Beast
-        card they rule starting at the top of the Cradle and going down through
-        the regions.
+        No. (Reversed ruling in Dec 2026.)
   cards:
     - Wild Mounts
 - faq:
@@ -679,11 +679,6 @@
       a: >-
         Take one favor per adviser of that suit. So if they have two Hearth
         advisers, take two favor from the Hearth bank.
-    - q: What happens if the bandits rule this and are victorious?
-      a: >-
-        Burn the gained favor. I will likely add a clarifying rule to always
-        burn favor going to bandits, since this behavior is baked into cards
-        like $link:Toll Roads$.
   cards:
     - Military Parade
 - faq:
@@ -760,6 +755,9 @@
         Which cards count for the most common suit, and which get discarded
         exactly?
       a: Count and discard cards at all sites. Do not count or discard advisers.
+    - q: >-
+        If the discard is prevented, such as with $link:Wild Pastures (NF)$, does this reduce favor burn?
+      a: Yes, burn one less favor per discard prevented.
   cards:
     - Riots
 - faq:
@@ -789,6 +787,11 @@
       a: >-
         Nope. They burn all of their secrets except one, whether face up or
         down.
+    - q: >-
+        If another player has secrets on cards, such as if $link:Sneak Attack$
+        is used, are those secrets protected?
+      a: >-
+        Yes, secrets on cards are protected. Book Burning only affects secrets on the board.
   cards:
     - Book Burning, Book Burning (NF)
 - faq:
@@ -1017,6 +1020,10 @@
         warbands between Imperial sites and my board?
       a: >-
         Yes.
+    - q: >-
+        Can I both place warbands at sites and take them?
+      a: >-
+        No, you must do one or the other.
   cards:
     - Vow of Union (NF)
 - faq:
@@ -1073,6 +1080,9 @@
         If I discard a card that has favor on it, does the favor return to its
         bank in time to take using this power?
       a: Yes!
+    - q: >-
+        If the discard is prevented, such as with $link:Wild Pastures (NF)$, do I still get favor?
+      a: Nope.
   cards:
     - Taming Charm
 - faq:
@@ -1208,6 +1218,13 @@
   cards:
     - Bandit Crown
 - faq:
+    - q: When using these cards, do the bandits also rule, or do only I rule?
+      a: >-
+        Only you rule for the purpose of using those cards.
+        This means you can get around cards such as $link:Bandit Forest$.
+  cards:
+    - Bandit Crown (NF)
+- faq:
     - q: >-
         Does this protect sites from being discarded even if the winner does not
         rule it?
@@ -1331,3 +1348,13 @@
       a: You can use Town Meeting to take from any combination of favor banks.
   cards:
     - Town Meeting
+- faq:
+    - q: Can I use this if I don't have enough warbands to replace all the bandits?
+      a: No, you need to replace them in full.
+  cards:
+    - Bandit Prince
+- faq:
+    - q: Does this double only the 3 legacy points from winning, or all legacy points?
+      a: All of them!
+  cards:
+    - Ruined Temple (NF)

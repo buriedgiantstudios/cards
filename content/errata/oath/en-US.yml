@@ -1,0 +1,18 @@
+- errata:
+    - text: This card should read 'If any of your warbands would be killed, place them on Hospital's site **unless its ruler changed this camapign**.' This makes it compatible with Empire rules in New Foundations. (NOT IN PRINT)
+  card: Hospital
+- errata:
+    - text: This card should state explicitly that it ignores its own locked restriction. (NOT IN PRINT)
+  card: Giant's Path
+- errata:
+    - text: This card should say 'if your pawn is **raided** at this site...' to prevent the Chancellor from allowing Citizens at other sites to use it. (NOT IN PRINT)
+  card: Towering Rampart
+- errata:
+    - text: This card needs to specify that bandits burn the favor if they use it. (NOT IN PRINT)
+  card: Military Parade
+- errata:
+    - text: This card needs to specify a more exact timing window--'**At the start of Throne**, this site's ruler may secretly keep a relic they have facedown.' (NOT IN PRINT)
+  card: Hiding Place
+- errata:
+    - text: This card should say 'This turn, you may act as if any cards you trade and muster on are Discord cards **during those actions**.' As a result, favor returns to the printed banks in your Rest Phase. (NOT IN PRINT)
+  card: Spiteful Mirror
